@@ -1,0 +1,6 @@
+{
+  "name": "RD Solar",
+  "description": "Reduza sua conta de luz em até 95%. Especialistas em projeto, financiamento e instalação de sistemas de energia solar fotovoltaica para residências, comércios e indústrias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
